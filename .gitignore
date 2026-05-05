@@ -1,0 +1,20 @@
+# 忽略构建目录
+build-*/
+Release/
+Debug/
+x64/
+x86/
+
+# 忽略VS生成文件
+.vs/
+*.user
+*.suo
+
+# 忽略二进制文件
+*.exe
+*.dll
+*.obj
+*.o
+
+# 忽略OpenCV依赖（如果你不希望上传）
+opencv/
